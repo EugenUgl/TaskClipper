@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ConsoleAppTaskExp/ConsoleAppTaskExp.csproj" />
+  <Project Path="TaskClippers/TaskClippers.csproj" Id="36643dcf-ed23-40b7-9b89-ef279e29a85b" />
+</Solution>
